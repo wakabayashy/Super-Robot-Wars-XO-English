@@ -52,7 +52,7 @@ Useful reports include:
 
 Please provide a screenshot, the relevant menu or gameplay location, and the steps needed to reproduce the issue.
 
-**Beta access is private and available on request.** Contact wakabayashy through the team Discord. Access can be authorized individually.
+**Beta access is private and available on request.** Contact wakabayashy through my Discord server. Access can be authorized individually.
 
 ## Community
 
@@ -64,9 +64,9 @@ No public patch download is announced in this repository at this time.
 
 ## Credits
 
-**Team / project release:** wakabayashy
+**Project / release:** wakabayashy
 
-This project is maintained under the wakabayashy team. Further contributor credits will be added as they are confirmed.
+This is an independent project maintained by wakabayashy. Special thanks to **Darkroder92** for allowing me to use the logo he created. Further contributor credits will be added as they are confirmed.
 
 ## Disclaimer
 
