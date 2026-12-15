@@ -56,7 +56,7 @@ Please provide a screenshot, the relevant menu or gameplay location, and the ste
 
 ## Community
 
-**Discord:** https://discord.gg/qf33SZmpn
+**Discord:** https://discord.gg/BF7cZzXt3U
 
 **GitHub profile:** https://github.com/wakabayashy
 
