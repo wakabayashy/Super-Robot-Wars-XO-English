@@ -1,73 +1,56 @@
 # Super Robot Wars XO — Xbox 360 English Translation
 
-An AI-assisted English translation and user-interface project for **Super Robot Wars XO** on **Xbox 360**.
+**Release Candidate 1.0 — complete English patch, prepared for public release (December 30, 2026).**
 
-> **Current status: Private Beta testing in progress.**
+An independent AI-assisted English localization of the original Japanese Xbox 360 game.
 
-## About the Project
+## Download
 
-This project aims to make the Japanese Xbox 360 release of Super Robot Wars XO accessible to English-speaking players.
+The complete RC 1.0 package is prepared for publication on the [Releases page](https://github.com/wakabayashy/Super-Robot-Wars-XO-English/releases). The release asset is pending upload.
 
-The work includes translating game text and adapting interface resources so that English text can be displayed clearly within the original game.
+## What's included
 
-## Translation and Technical Work
+- English story and extra scenarios, battle dialogue, combat logs, unit and pilot information, encyclopedia, menus and interfaces.
+- Comprehensive UI and proportional-font overhaul, including all 81 episode title cards, mission goals, skill and status screens.
+- Terminology and glossary harmonization across scripts, battle quotes and encyclopedia entries.
+- Startup, text rendering and layout fixes.
+- Optional in-box dialogue backlog (up to 31 previous dialogue boxes).
+- Windows patch installer supporting a clean extracted Japanese game or an update from supported earlier English builds, with SHA-256 verification and rollback for in-place updates.
 
-The project involves more than translating dialogue. Text and interface elements must be adapted to the game's existing layouts and resource constraints.
+## Installation
 
-Current areas of work include:
+1. Extract the release ZIP and close Xenia.
+2. Run `Apply_Patch.bat`.
+3. Select a clean extracted Japanese game folder containing `default.xex` (recommended), or update a supported earlier English build.
+4. Choose Standard English or English with the optional In-Box Dialogue Backlog.
+5. Confirm all seven SHA-256 checks report OK, then launch the patched `default.xex` in Xenia.
 
-- English translation of game text.
-- Interface and menu corrections.
-- Text sizing, positioning and alignment.
-- Character and unit information screens.
-- Script and in-game text corrections.
-- Testing changes without regressing previously validated screens.
+See the included `README.txt` for full instructions, backlog controls and rollback details. A clean-copy installation leaves the original game untouched.
 
-Previously validated UI work includes adjustments to the Skill Parts, Description and Encyclopedia layouts. Further interface and script corrections remain part of the ongoing project work.
+## Beta testing and feedback
 
-## Current Progress
+The game has been completed from beginning to end by a human beta tester. This is a complete English release candidate, not an invitation-only beta. Feedback is still welcome: remaining translation errors, graphical issues, freezes or other bugs can be reported with a screenshot, scenario or menu location, reproduction steps and your emulator or console configuration.
 
-- **Platform:** Xbox 360
-- **Language:** English
-- **Translation method:** AI-assisted
-- **Current status:** Private Beta testing in progress
-- **Beta access:** Available on request through Discord
-- **Public release:** To be announced
+The included instructions target Xenia; physical Xbox 360 hardware compatibility has not been independently confirmed here.
 
-The current Beta is not a final release. Further testing and corrections are required.
+## Credits and special thanks
 
-## Beta Testing
+- **wakabayashy** — original AI-assisted translation, technical integration, initial graphical editing and project coordination.
+- **theoldnile** — comprehensive rework of the graphical interface and UI.
+- **gethn7** — complete end-to-end human beta playthrough.
+- **Darkroder92** — permission to use his logo.
 
-Invited testers are checking the game and reporting problems encountered during gameplay.
+**A huge and very special thank you to theoldnile**, who took over my original graphical editing work and reworked the entire user interface. The improvements to fonts, menus, layouts and visual presentation were an enormous contribution to this project.
 
-Useful reports include:
+**An equally huge thank you to gethn7**, who completed a full beta playthrough from the beginning of the game all the way to the ending. His time and dedication were invaluable in making this release possible.
 
-- Remaining Japanese text.
-- Translation or terminology errors.
-- UI alignment, sizing and text overflow.
-- Incorrect or missing interface labels.
-- Script and event problems.
-- Crashes, freezes or progression issues.
-- Regressions in previously validated screens.
-
-Please provide a screenshot, the relevant menu or gameplay location, and the steps needed to reproduce the issue.
-
-**Beta access is private and available on request.** Contact wakabayashy through my Discord server. Access can be authorized individually.
+Thank you both sincerely for your tremendous work, patience and dedication. This release would not be what it is without you.
 
 ## Community
 
-**Discord:** https://discord.gg/BF7cZzXt3U
-
-**GitHub profile:** https://github.com/wakabayashy
-
-No public patch download is announced in this repository at this time.
-
-## Credits
-
-**Project / release:** wakabayashy
-
-This is an independent project maintained by wakabayashy. Special thanks to **Darkroder92** for allowing me to use the logo he created. Further contributor credits will be added as they are confirmed.
+- [Discord](https://discord.gg/BF7cZzXt3U)
+- [GitHub project overview](https://github.com/wakabayashy/wakabayashy)
 
 ## Disclaimer
 
-This is an unofficial fan translation project. All game titles, trademarks and original copyrighted material belong to their respective owners. This repository is for project information and patch development only; it does not distribute original game files, ROMs, disc images or copyrighted game assets. Please use your own legally obtained copy of the game.
+Unofficial fan translation. All rights to the original game belong to their respective owners. Use your own legally obtained Japanese copy; the package is a patch, not a complete game.
