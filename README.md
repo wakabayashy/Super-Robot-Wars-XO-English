@@ -14,7 +14,7 @@ The complete RC 1.0 package is prepared for publication on the [Releases page](h
 - Comprehensive UI and proportional-font overhaul, including all 81 episode title cards, mission goals, skill and status screens.
 - Terminology and glossary harmonization across scripts, battle quotes and encyclopedia entries.
 - Startup, text rendering and layout fixes.
-- Optional in-box dialogue backlog (up to 31 previous dialogue boxes).
+- Optional In-Box Dialogue Backlog, created by **theoldnile** (review up to 31 previous dialogue boxes).
 - Windows patch installer supporting a clean extracted Japanese game or an update from supported earlier English builds, with SHA-256 verification and rollback for in-place updates.
 
 ## Installation
@@ -36,11 +36,11 @@ The included instructions target Xenia; physical Xbox 360 hardware compatibility
 ## Credits and special thanks
 
 - **wakabayashy** — original AI-assisted translation, technical integration, initial graphical editing and project coordination.
-- **theoldnile** — comprehensive rework of the graphical interface and UI.
+- **theoldnile** — comprehensive rework of the graphical interface and UI, and creation of the optional In-Box Dialogue Backlog feature.
 - **gethn7** — complete end-to-end human beta playthrough.
 - **Darkroder92** — permission to use his logo.
 
-**A huge and very special thank you to theoldnile**, who took over my original graphical editing work and reworked the entire user interface. The improvements to fonts, menus, layouts and visual presentation were an enormous contribution to this project.
+**A huge and very special thank you to theoldnile**, who took over my original graphical editing work and reworked the entire user interface. The improvements to fonts, menus, layouts and visual presentation were an enormous contribution to this project. He also created the optional **In-Box Dialogue Backlog** feature, allowing players to revisit previous dialogue without leaving the current scene. Players can choose whether to enable it during installation.
 
 **An equally huge thank you to gethn7**, who completed a full beta playthrough from the beginning of the game all the way to the ending. His time and dedication were invaluable in making this release possible.
 
